@@ -29,7 +29,7 @@ export default function ChatHeader() {
 
   return (
     <header className="flex items-center justify-between p-4 border-b bg-secondary/50">
-      <h1 className="text-xl font-bold font-headline text-primary">LinkChat</h1>
+      <h1 className="text-xl font-bold font-headline text-primary">BoozBaalChat</h1>
       <Button variant="ghost" size="icon" onClick={handleShare} aria-label="Share Chat">
         <Share2 className="h-5 w-5" />
       </Button>

@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'LinkChat',
+  title: 'BoozBaalChat',
   description: 'Instant, shareable chat rooms.',
 };
 

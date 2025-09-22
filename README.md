@@ -1,4 +1,4 @@
-# LinkChat
+# BoozBaalChat
 
 This is an instant, shareable chat room application built with Next.js and Firebase.
 
